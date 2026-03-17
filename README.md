@@ -1,4 +1,5 @@
-# <img src="web/public/gen-anti/logo_enterprise_v2.png" alt="SimShuffle Logo" width="60" vertical-align="middle"> SimShuffle: Enterprise eSIM Ecosystem
+# ![SimShuffle Logo](./web/public/gen-anti/logo_enterprise_v2.png) SimShuffle: Enterprise eSIM Ecosystem
+
 
 > [!IMPORTANT]
 > **Elite Connectivity for Global Operations.** High-performance eSIM marketplace and lifecycle management for travelers and IoT fleets.
