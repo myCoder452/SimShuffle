@@ -1,10 +1,15 @@
-# 📱 SimShuffle: Enterprise eSIM Ecosystem
+# <img src="web/public/gen-anti/logo_enterprise_v2.png" alt="SimShuffle Logo" width="60" vertical-align="middle"> SimShuffle: Enterprise eSIM Ecosystem
 
-[![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
-[![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+> [!IMPORTANT]
+> **Elite Connectivity for Global Operations.** High-performance eSIM marketplace and lifecycle management for travelers and IoT fleets.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo">
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind">
+</p>
 
 SimShuffle is a high-performance, enterprise-grade eSIM marketplace and lifecycle management platform. Designed for global travelers and IoT fleets, it provides a unified interface for discovering, provisioning, and managing cellular connectivity in 190+ countries with zero-latency overhead.
 
@@ -12,17 +17,15 @@ SimShuffle is a high-performance, enterprise-grade eSIM marketplace and lifecycl
 
 ## ✨ Core Features
 
-- **Global Discovery**: Real-time access to 500+ carrier paths with local breakout technology.
-- **Instant Provisioning**: Move from plan selection to active 5G connectivity in under 2 seconds.
-- **Unified Fleet Management**: Monitor usage, rotate plans, and manage IMEI locking via a single API or dashboard.
-- **Elite Design System**: Premium user experience built on glassmorphism, fluid motion, and enterprise-scale spacing.
-- **Zero-Trust Security**: End-to-end encryption for provisioning tokens and secure credential storage.
+*   **🌍 Global Discovery**: Real-time access to 500+ carrier paths with local breakout technology.
+*   **⚡ Instant Provisioning**: Move from plan selection to active 5G connectivity in under 2 seconds.
+*   **📊 Unified Fleet Management**: Monitor usage, rotate plans, and manage IMEI locking via a single API or dashboard.
+*   **💎 Elite Design System**: Premium user experience built on glassmorphism, fluid motion, and enterprise-scale spacing.
+*   **🛡️ Zero-Trust Security**: End-to-end encryption for provisioning tokens and secure credential storage.
 
 ---
 
 ## 🏗️ Technical Architecture
-
-SimShuffle leverages a modern, decoupled stack built for high-scale concurrency and type-safe integration.
 
 ```mermaid
 graph TD
@@ -51,11 +54,22 @@ graph TD
 
 ## 📁 System Components
 
-| Component | Path | Description |
-| :--- | :--- | :--- |
-| **Backend** | `/api` | The core NestJS engine handling business logic, user auth, and connectivity orchestration. |
-| **Web** | `/web` | A Next.js 15 dashboard featuring advanced analytics, marketplace, and admin controls. |
-| **Mobile** | `/mobile` | An Expo-powered consumer app for on-the-go eSIM activation and real-time usage tracking. |
+| Component | Path | Tech Stack | Description |
+| :--- | :--- | :--- | :--- |
+| **Backend** | [`/api`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/api) | NestJS, Prisma, PostgreSQL | Core logical engine handling auth, orders, and provisioning. |
+| **Web Dashboard** | [`/web`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/web) | Next.js 15, Tailwind, Framer | Advanced analytics and marketplace admin interface. |
+| **Mobile App** | [`/mobile`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/mobile) | Expo, React Native | Consumer app for on-the-go eSIM activation & tracking. |
+
+---
+
+## 💼 Investor & Strategic Assets
+
+The platform includes comprehensive documentation for stakeholders and investors, located in the [`investor_assets/`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/investor_assets) directory.
+
+*   **📊 [Financial Analysis](file:///home/eychp/Documents/dev/simCard/sim-card-platform/investor_assets/financial_analysis.html)**: Projecting growth and market penetration strategies.
+*   **🚀 [Investor Pitch Deck](file:///home/eychp/Documents/dev/simCard/sim-card-platform/investor_assets/pitch_deck.html)**: Interactive vision presentation.
+*   **⚖️ [Legal & Compliance Strategy](file:///home/eychp/Documents/dev/simCard/sim-card-platform/investor_assets/legal_compliance_strategy.html)**: Global regulatory framework navigation.
+*   **📑 [Investor Pitch (Markdown version)](file:///home/eychp/Documents/dev/simCard/sim-card-platform/investor_assets/INVESTOR_PITCH.md)**: Deep dive into the business model and roadmap.
 
 ---
 
@@ -63,22 +77,19 @@ graph TD
 
 ### **Prerequisites**
 - **Node.js**: v20+ (LTS recommended)
-- **Local Database**: SQLite (bundled) or PostgreSQL
+- **Local Database**: SQLite (bundled default) or PostgreSQL
 
-### **One-Step Backend Setup**
-```bash
-cd api
-npm install
-npx prisma migrate dev --name init
-npm run start:dev
-```
+### **Frontend & Backend Setup**
+Launch all components independently using their respective development environments:
 
-### **Frontend Orchestration**
 ```bash
-# Web Dashboard
+# 1. API Core
+cd api && npm install && npx prisma migrate dev && npm run start:dev
+
+# 2. Web Dashboard
 cd web && npm install && npm run dev
 
-# Mobile Consumer App
+# 3. Mobile App
 cd mobile && npm install && npm run start
 ```
 
@@ -98,10 +109,14 @@ cd mobile && npm install && npm run start
 ## 🎨 Design Philosophy
 
 SimShuffle follows the **Elite Connectivity Standard**:
-- **Glassmorphism**: High-blur background ambience for depth.
-- **Enterprise Rhythm**: Generous 15rem vertical padding and 80rem content constraints.
-- **Fluid Motion**: Framer Motion powered micro-interactions.
-- **Typography Title**: Ultra-bold `text-8xl` headers with nuanced tracking.
+
+> [!NOTE]
+> Our design system is optimized for high-pressure enterprise environments where clarity and motion-based feedback are paramount.
+
+- **🪞 Glassmorphism**: High-blur background ambience for depth and layered visual hierarchy.
+*   **📏 Enterprise Rhythm**: Generous vertical padding and strictly constrained content widths for elite readability.
+- **🚀 Fluid Motion**: Framer Motion powered micro-interactions that provide tactile digital feedback.
+*   **🖋️ Typography Title**: Ultra-bold headers with nuanced tracking for a premium "Brand Identity" feel.
 
 ---
 
@@ -110,6 +125,14 @@ SimShuffle follows the **Elite Connectivity Standard**:
 - **DB Studio**: Manage your data visually with `cd api && npx prisma studio`.
 - **E2E Testing**: Run full system validation with `npm run test` in the respective directories.
 - **Linting & Formatting**: Enforce strict standards with Prettier and ESLint.
+
+---
+
+## 🧭 Explore the Ecosystem
+
+*   **API Reference**: Check the [`/api/README.md`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/api/README.md) for endpoint documentation.
+*   **Web Guide**: Check [`/web/README.md`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/web/README.md) for dashboard architecture.
+*   **Mobile Guide**: Check [`/mobile/README.md`](file:///home/eychp/Documents/dev/simCard/sim-card-platform/mobile/README.md) for app deployment.
 
 ---
 
