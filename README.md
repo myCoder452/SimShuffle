@@ -1,4 +1,5 @@
-# ![SimShuffle Logo](./web/public/gen-anti/logo_enterprise_v2.png) SimShuffle: Enterprise eSIM Ecosystem
+# 📱 SimShuffle: Enterprise eSIM Ecosystem
+
 
 
 > [!IMPORTANT]
